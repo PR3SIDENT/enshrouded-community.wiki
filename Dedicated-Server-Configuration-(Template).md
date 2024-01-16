@@ -1,6 +1,6 @@
 The following file is created when the server first runs, the file is called “enshrouded_server.json”. This is the main configuration file for your Enshrouded server... It contains the following entries:
 
-```{
+`{
 
                 "name": "Enshrouded Server",
 
@@ -18,4 +18,4 @@ The following file is created when the server first runs, the file is called “
 
                 "slotCount": 16
 
-}```
+}`
