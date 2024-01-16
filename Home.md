@@ -7,5 +7,10 @@ _These are all guides you can follow to host your own Enshrouded Game Server, ei
 * AMP Guide
 * Docker Guide
 
-# Known 3rd Party Hosting Providers
-_These providers are providing Enshrouded server rentals, usually these providers are easier for people to use who are not technically inclined or experienced in hosting a server for themselves. _
+# 3rd Party Hosting Providers
+_These providers are providing Enshrouded server rentals, usually these providers are easier for people to use who are not technically inclined or experienced in hosting a server for themselves. This list is being constantly updated... _
+
+* Apex Hosting
+* GTX Hosting
+* Survival Servers
+* Nitrado
