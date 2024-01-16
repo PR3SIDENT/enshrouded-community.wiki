@@ -49,3 +49,7 @@ The default query port is 15637, however you can change this field for your netw
 
 ## slotCount
 This option allows the definition of the maximum of player slots you want available in the server. The slot count must be a number between 1 and 16. Each slot (player) will increase the impact on the performance of the server.
+
+* In idle state the server process uses ~4.4GB of physical RAM.
+* Each player needs up to 100MB of additional RAM.
+* In total the server should not use more than 6GB of physical RAM.
